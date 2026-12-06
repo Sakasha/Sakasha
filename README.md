@@ -28,7 +28,7 @@
 <img src="./assets/coder-girl.gif" width="280" align="right" alt="Pixel art girl coding on a laptop">
 
 </div>
-I'm **Sathvika K.S.**, a Computer Science student passionate about building technology that solves real-world problems.
+I'm Sathvika K.S., a Computer Science student passionate about building technology that solves real-world problems.
 
 - 🎓 Currently pursuing Computer Science, with a strong interest in software development.
 - 🤖 Exploring Artificial Intelligence and Machine Learning, particularly RAG systems and Knowledge Graphs.
