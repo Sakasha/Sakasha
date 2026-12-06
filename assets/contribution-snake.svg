@@ -1,0 +1,27 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <rect x="5" y="10" width="20" height="20" rx="4" fill="#432044"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="180" rx="18" fill="#171321"/>
+  <rect x="45" y="30" width="810" height="70" fill="url(#grid)"/>
+
+  <path d="M65 80 H320 Q350 80 350 110 H500 Q530 110 530 80 H680"
+        stroke="#EF93C4" stroke-width="15"
+        stroke-linecap="round" fill="none">
+    <animate attributeName="stroke-dasharray"
+             values="0 800;800 0"
+             dur="5s" repeatCount="indefinite"/>
+  </path>
+
+  <circle cx="680" cy="80" r="12" fill="#EF93C4"/>
+
+  <text x="450" y="150" text-anchor="middle"
+        font-family="Arial" font-size="15"
+        fill="#E8B5F7">
+    
+  </text>
+</svg>

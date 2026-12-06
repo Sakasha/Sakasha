@@ -1,0 +1,13 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+  <defs>
+    <linearGradient id="g">
+      <stop stop-color="#7B2FF7"/>
+      <stop offset=".5" stop-color="#B828E5"/>
+      <stop offset="1" stop-color="#EF93C4"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 35 Q300 130 600 55 T1200 35 V150 H0Z" fill="url(#g)"/>
+  <path d="M0 70 Q300 150 600 85 T1200 70 V150 H0Z" fill="#B828E5" opacity=".35"/>
+  <text x="600" y="115" font-family="Arial" font-size="22" text-anchor="middle" fill="white" font-weight="bold">Thanks for visiting. 💜</text>
+</svg>
