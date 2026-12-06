@@ -17,25 +17,23 @@
 <code>💜 DEVELOPER</code>
 <code>🤖 AI ENTHUSIAST</code>
 <code>🚀 BUILDER</code>
-
-<br><br>
+<br>
 </div>
 
 ---
-<h2 align="center">💜 About Me</h2>
+<h2 align="center">About Me</h2>
 
 <div align="center">
 
 <img src="./assets/coder-girl.gif" width="280" align="right" alt="Pixel art girl coding on a laptop">
 
 </div>
-I'm Sathvika K.S. , a Computer Science student passionate about building technology that solves real-world problems
+I'm **Sathvika K.S.**, a Computer Science student passionate about building technology that solves real-world problems.
 
--🎓 Studying Computer Science right now, with a focus on software development
--🤖 Digging into AI and machine learning, especially RAG systems and knowledge graphs.
--⚡ Testing out new tools through side projects and sharpening my engineering habits along the way.
--🎯 Hoping to build software that actually scales and is useful to people.
-
+- 🎓 Currently pursuing Computer Science, with a strong interest in software development.
+- 🤖 Exploring Artificial Intelligence and Machine Learning, particularly RAG systems and Knowledge Graphs.
+- ⚡ Experimenting with new technologies through side projects while continuously improving my engineering skills.
+- 🎯 Aspiring to build meaningful software that makes a real-world impact.
 <br clear="all">
 
 ---
@@ -75,7 +73,7 @@ I'm Sathvika K.S. , a Computer Science student passionate about building technol
 
 <div align="center">
 
-I'm always open to connecting with fellow developers
+I'm always open to connecting with fellow developers!
 </div>
 
 <br>
@@ -83,8 +81,6 @@ I'm always open to connecting with fellow developers
 <div align="center">
 
 <img src="./assets/footer.svg" width="100%" alt="Purple waving footer">
-
-### Thanks for visiting! 💜
 
 </div>
 	
